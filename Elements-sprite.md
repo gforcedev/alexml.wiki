@@ -1,0 +1,1 @@
+The Sprite is the document element of the file. It is like the <html> element, in that it is the first to be opened and the last to be closed.
