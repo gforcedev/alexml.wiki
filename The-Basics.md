@@ -10,6 +10,7 @@ Comments can literally just be plaintext, as the interpreter only looks at the f
 <subsprite path="sprite.png"> The head
 ....
 </subsprite>
+```
 
 # Using Alexml
 The class used is an ```AlexSprite```, which extends the libgdx actor, this means that, like a libgdx actor, it has useful methods:
