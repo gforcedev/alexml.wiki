@@ -1,7 +1,7 @@
 # Alexml Wiki
 
 - [[Home]]
-- [[Xml]]
+- [[The Basics]]
 
 ### Xml Elements
 - [[Sprites]]
