@@ -13,7 +13,7 @@ Comments can literally just be plaintext, as the interpreter only looks at the f
 ```
 
 # Using Alexml
-The class used is an ```AlexSprite```, which extends the libgdx actor, this means that, like a libgdx actor, it has useful methods:
+The class used is an ```AlexSprite```, which (indirectly) extends the libgdx actor, this means that, like a libgdx actor, it has useful methods:
   * setX()
   * setY()
   * setScaleX()
