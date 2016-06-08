@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[The Basics]]
+- [[Advanced Alex]]
 
 ### [[Xml Docs]]
 - [[Sprites]]
