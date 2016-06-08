@@ -9,5 +9,5 @@
 - [[Animations]]
 - [[Frames]]
 
-### Java
+### [[Java Docs]]
 - [[alexSprite]]
