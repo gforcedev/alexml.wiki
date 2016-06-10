@@ -23,5 +23,5 @@ The class used is an ```AlexSprite```, which (indirectly) extends the libgdx act
 
 You do ```stage.addActor(myAlexSprite)```. A really good tutorial on how to use scene2d can be found at [gamefromscratch](http://www.gamefromscratch.com/post/2015/01/06/LibGDX-Video-Tutorial-Scene2D-Actors-and-Actions.aspx)
 
-# Advance Alex
-For more advanced usage of aleXML visit [[Advanced Alex]] 
+# Advanced Alex
+For advanced usage of aleXML visit [[Advanced Alex]] 
