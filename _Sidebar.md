@@ -3,6 +3,7 @@
 - [[Home]]
 - [[The Basics]]
 - [[Advanced Alex]]
+- [[Alex Editor]]
 
 ### [[Xml Docs]]
 - [[Sprites]]
