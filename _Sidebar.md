@@ -1,6 +1,5 @@
-# Alexml Wiki
+# [Alexml Wiki](Home)
 
-- [[Home]]
 - [[The Basics]]
 - [[Advanced Alex]]
 - [[Alex Editor]]
@@ -14,5 +13,5 @@
 ### [[Java Docs]]
 - [[alexSprite]]
 
-### For Devs
+### [[For Devs]]
 - [[Intellij Code Inspections]]
