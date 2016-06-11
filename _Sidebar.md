@@ -15,4 +15,4 @@
 
 ### [[For Devs]]
 - [[Intellij Code Inspections]]
-- [[Building Alexml]]
+- [[Building Alex]]
