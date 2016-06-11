@@ -11,7 +11,6 @@
 - [[Frames]]
 
 ### [[Java Docs]]
-- [[alexSprite]]
 
 ### [[For Devs]]
 - [[Intellij Code Inspections]]
