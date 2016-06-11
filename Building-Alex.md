@@ -7,6 +7,7 @@
   * Edit the build.gradle file so that it contains the current version (inside the allprojects section)
   * ./gradlew desktop:dist (on windows, remove the ./ from the beginning)
   * Copy the data folder in core/assets to desktop/build/libs
+  * Copy the README and LICENSE files to desktop/build/libs
   * Zip up everything inside desktop/build/libs
   * Publish release to Github.
 
