@@ -3,9 +3,12 @@
 
 ## Attributes
 ```x```, ```y```, ```width```, ```height``` - The x, y, width and height on the image of the rectangular section to be drawn. You can get the values for these by selecting the section of the image you want in paint.net, and seeing the values on the info bar at the bottom. The x and y are for the top left of the quadrilateral you are drawing, and if an attribute is not included then these will default to a 10x10 square at 0,0 on your image.
+Use a tildarrr(~) for relative coordinates!
 
 
 ```drawx```, ```drawy``` - The internal coordinates for where the subsprite should be drawn within the AlexSprite for this particular frame of the animation. The x and y are for where the bottom left corner of the animation will be drawn, and default to 0,0 if the attributes aren't included
+
+`repeats` - How many times a frame is repeated. Can be used to change a frames duration or, using relative coordinates, creating a smooth animation with little effort!
 
 ## Example
 ```xml
